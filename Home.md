@@ -1,2 +1,1 @@
-# design mode 
-# all lessons here ...
+# design mode
